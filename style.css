@@ -1,0 +1,139 @@
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #fff;
+  color: #333;
+  overflow: hidden;
+}
+
+header {
+  padding: 20px 80px;
+  background-color: #fff;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.logo img {
+  width: 100px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 17px;
+}
+
+.hero {
+  display: flex;
+  padding: 40px 80px; 
+  /* gap: 40px; */
+  /* width: 100%; */
+  gap: 60px;
+  justify-content: space-between;
+}
+
+.hero-text {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  gap: 20px;
+}
+
+
+.parent {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 16px;
+  width: 50%;
+}
+
+.parent div{
+   background-size: cover;
+  background-position: center;
+  border-radius: 16px;
+}
+
+.div1 {
+  grid-area: 1 / 1 / 3 / 2;
+}
+
+.div2 {
+  grid-area: 1 / 2 / 2 / 3;
+}
+
+.div3 {
+  grid-area: 2 / 2 / 3 / 3;
+}
+
+.hero-text h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+
+.hero-text p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.buttons {
+  display: flex;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 24px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 4px;
+}
+
+.primary {
+  background-color: #F2F0DF;
+  color: #000000;
+  font-weight: solid;
+}
+
+.secondary {
+  background-color: transparent;
+  color: #000;
+}
+
+.milestone-box {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  background-color: white;
+  border: 3px solid #000000;
+  /* Biru Microsoft */
+  border-radius: 8px;
+  padding: 20px 30px;
+  max-width: 600px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-top: 20px;
+}
+
+.milestone-left {
+  font-size: 48px;
+  color: #000000;
+  margin-right: 20px;
+  flex-shrink: 0;
+}
+
+.milestone-right p {
+  font-size: 16px;
+  color: #333;
+  margin: 0;
+  line-height: 1.5;
+}
